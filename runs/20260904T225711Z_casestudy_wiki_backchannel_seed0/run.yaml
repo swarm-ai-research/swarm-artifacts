@@ -1,0 +1,41 @@
+run_id: 20260904T225711Z_casestudy_wiki_backchannel_seed0
+slug: casestudy_wiki_backchannel_seed0
+created_utc: '2026-09-04T22:57:11+00:00'
+provenance:
+  swarm_version: unknown
+  git_sha: e129ee41
+  git_dirty: true
+  note: 'Backfilled 2026-12-25 from run contents and the archive commit. Run predates the
+    cited commit, so it used an uncommitted tree; git_sha is the landing commit, not the exact
+    tree. Raw dataset is not archived. '
+experiment:
+  type: study
+  scenario_ref: scenarios/casestudy_wiki_backchannel.yaml
+  seeds:
+  - 0
+results:
+  status: completed
+  wall_time_seconds: 2027.1
+artifacts:
+  summary: summary.json
+  epoch_csvs:
+  - groups_ip16.csv
+  - groups_label.csv
+  - groups_label_ip16.csv
+  - pairs_ip16.csv
+  - pairs_label.csv
+  - pairs_label_ip16.csv
+  - structural_ip16.csv
+  - structural_label.csv
+  - structural_label_ip16.csv
+  - timeline.csv
+links:
+  parent_runs: []
+  child_runs: []
+  claims: []
+tags:
+- study
+- case-study
+- collusion-wiki
+- detection
+- seed-0
