@@ -309,7 +309,7 @@ This mirrors the availability-integrity tradeoff in distributed systems and the 
 
 1. **Simulation fidelity.** Agent behavioral models are simplified; real LLM agents may exhibit more complex strategic behavior
 2. **Single-seed sensitivity.** Most scenario results use seed 42; sweep results with multiple seeds show 10-20% variance
-3. **Metric completeness.** The Gini coefficient is 0.0 in all single-seed runs due to uniform within-epoch payoff distribution, masking between-type inequality
+3. **Metric completeness.** Payoff inequality was not measured in the single-seed runs. The Gini coefficient and payoff standard deviation read 0.0 in the exported run histories because the exporter left those fields at their default values, not because payoffs were uniform; no conclusion about inequality between agent types should be drawn from them
 4. **Collusion detection calibration.** The zero-detection result may reflect miscalibration rather than absence of collusion
 
 ---
